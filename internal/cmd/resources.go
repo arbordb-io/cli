@@ -199,7 +199,7 @@ func address(i console.Instance) string {
 	if i.Hostname == "" {
 		return ""
 	}
-	return i.Hostname + ":7474"
+	return i.Hostname + ":" + databasePort
 }
 
 // pickInstance finds the instance named by want (its ID, slug or name). With no want it

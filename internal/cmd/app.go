@@ -30,9 +30,11 @@ import (
 )
 
 // Set at build time. clientID is the tool's sign-in application; it is public, not a secret.
+// databasePort is only changed to test against a database on this computer.
 var (
-	version  = "dev"
-	clientID = ""
+	version      = "dev"
+	clientID     = ""
+	databasePort = "7474"
 )
 
 // Exit codes. Scripts and agents depend on them, so they never change meaning.
